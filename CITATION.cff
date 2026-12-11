@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use WHOLE, please cite the paper below."
+title: "WHOLE: WSI Histology Outlining from Latent Embeddings"
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-NC-SA-4.0
+authors:
+  - given-names: "Saahil"
+    email: "saahilw@iitb.ac.in"
+    orcid: "https://orcid.org/0009-0005-8142-6453"
+    affiliation: "ACTREC, Navi Mumbai & Indian Institute of Technology Bombay, Mumbai, India"
+  - family-names: "Rane"
+    given-names: "Swapnil Ulhas"
+    email: "srane@actrec.gov.in"
+    affiliation: "ACTREC, Tata Memorial Hospital & Homi Bhabha National Institute, Mumbai, India"
+  - family-names: "Sethi"
+    given-names: "Amit"
+    email: "asethi@iitb.ac.in"
+    affiliation: "Indian Institute of Technology Bombay, Mumbai, India"
+  - family-names: "Bameta"
+    given-names: "Tripti"
+    email: "tbameta@actrec.gov.in"
+    affiliation: "ACTREC & Homi Bhabha National Institute, Mumbai, India"
+repository-code: "https://github.com/TMC-ComputationalPathology/whole-tissue"
+preferred-citation:
+  type: conference-paper
+  title: "No Tissue Left Behind: WHOLE (WSI Histology Outlining from Latent Embeddings)"
+  authors:
+    - family-names: "Saahil"
+      given-names: "Washim"
+      email: "saahilw@iitb.ac.in"
+      orcid: "https://orcid.org/0009-0005-8142-6453"
+      affiliation: "ACTREC, Navi Mumbai & Indian Institute of Technology Bombay, Mumbai, India"
+    - family-names: "Rane"
+      given-names: "Swapnil Ulhas"
+      email: "srane@actrec.gov.in"
+      affiliation: "ACTREC, Tata Memorial Hospital & Homi Bhabha National Institute, Mumbai, India"
+    - family-names: "Sethi"
+      given-names: "Amit"
+      email: "asethi@iitb.ac.in"
+      affiliation: "Indian Institute of Technology Bombay, Mumbai, India"
+    - family-names: "Bameta"
+      given-names: "Tripti"
+      email: "tbameta@actrec.gov.in"
+      affiliation: "ACTREC & Homi Bhabha National Institute, Mumbai, India"
+  conference:
+    name: "Medical Imaging with Deep Learning (MIDL)"
+  year: 2027

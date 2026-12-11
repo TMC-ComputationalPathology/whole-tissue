@@ -1,0 +1,13 @@
+WHOLE decoder weights (the six .pt files in this folder)
+
+Copyright (c) 2026 Washim Saahil, Swapnil Ulhas Rane, Amit Sethi, Tripti Bameta
+
+These weights are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The code of this repository is licensed separately under the MIT licence
+(../LICENSE). The weights run only with the frozen kaiko ViT-S/8 encoder, which
+is not included and is licensed under the Kaiko Non-Commercial Public License v1.
+See ../MODEL_LICENSES.md.

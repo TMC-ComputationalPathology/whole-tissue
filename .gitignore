@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data and outputs: never committed
+*.svs
+*.tif
+*.tiff
+*.ndpi
+*.mrxs
+*.npy
+*.zarr/
+out/
+tokens/
+runs/
+
+# Encoder weights: never redistributed (Kaiko Non-Commercial licence)
+kaiko*.pt
+kaiko*.pth
